@@ -1,1 +1,0 @@
-import{_ as e,c,o,a,p as t,b as d}from"./index-DffMah0j.js";const _={},r=s=>(t("data-v-c7821878"),s=s(),d(),s),n={class:"dashboard scrollable"},p=r(()=>a("div",{class:"dashboard__view"},null,-1)),i=[p];function l(s,h){return o(),c("div",n,i)}const u=e(_,[["render",l],["__scopeId","data-v-c7821878"]]);export{u as default};
