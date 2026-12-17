@@ -1,0 +1,1 @@
+const o={domestic:"تولید داخل",imported:"وارداتی"},e=Object.entries(o).map(([t,a])=>({name:a,value:t})),c=({id:t,description:a,type:s})=>[t,a&&`— ${a}`,o[s]&&`(${o[s]})`].filter(Boolean).join(" "),n=({taxable:t,vat:a})=>t?`مشمول (${a??0}٪)`:"معاف";export{o as P,e as a,c as p,n as t};
